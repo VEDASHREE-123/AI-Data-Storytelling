@@ -1,0 +1,15 @@
+Date,Category,Product,Sales,Profit,Discount
+2023-01-01,Electronics,Laptop,1500,300,0.05
+2023-02-01,Electronics,Mouse,200,50,0.1
+2023-03-01,Electronics,Keyboard,180,40,0.05
+2023-04-01,Electronics,Monitor,2200,600,0.15
+2023-05-01,Electronics,Webcam,250,70,0.0
+2023-06-01,Electronics,Headphones,210,55,0.2
+2023-01-01,Clothing,T-Shirt,100,20,0.1
+2023-02-01,Clothing,Jeans,120,25,0.0
+2023-03-01,Clothing,Jacket,130,30,0.05
+2023-04-01,Clothing,Sneakers,1100,220,0.1
+2023-05-01,Clothing,Cap,150,35,0.0
+2023-06-01,Clothing,Socks,160,40,0.15
+2023-07-01,Electronics,Laptop,1600,320,0.05
+2023-08-01,Clothing,Jacket,140,35,0.05
